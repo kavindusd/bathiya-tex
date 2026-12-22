@@ -51,16 +51,16 @@
             <img src="${product.image}" alt="${product.name}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]">
           </a>
           ${ribbonHtml}
-          <div class="${hasRibbon ? 'px-4 pt-6 pb-4' : 'p-4'} flex flex-col gap-1">
-            <a href="product.html?id=${product.id}" class="text-left font-title text-[20px] leading-[24px] text-light-on-surface hover:text-light-primary transition-colors">
+          <div class="${hasRibbon ? 'px-3 pt-5 pb-3 sm:px-4 sm:pt-6 sm:pb-4' : 'p-3 sm:p-4'} flex flex-col gap-1">
+            <a href="product.html?id=${product.id}" class="text-left font-title text-[16px] leading-[20px] sm:text-[20px] sm:leading-[24px] text-light-on-surface hover:text-light-primary transition-colors">
               ${product.name}
             </a>
-            <p class="font-label text-[14px] text-light-primary tabular-nums font-semibold pt-0.5">${formatLKR(product.price)}</p>
+            <p class="font-label text-[13px] sm:text-[14px] text-light-primary tabular-nums font-semibold pt-0.5">${formatLKR(product.price)}</p>
           </div>
         </div>
-        <div class="px-4 pb-4">
-          <button type="button" data-add-id="${product.id}" class="bg-grad-card-btn w-full inline-flex items-center justify-center gap-1.5 text-light-on-primary-container border border-light-outline-variant/50 py-2.5 px-4 rounded-full font-label text-label-lg">
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+        <div class="px-3 pb-3 sm:px-4 sm:pb-4">
+          <button type="button" data-add-id="${product.id}" class="bg-grad-card-btn w-full inline-flex items-center justify-center gap-1.5 text-light-on-primary-container border border-light-outline-variant/50 py-2 px-3 sm:py-2.5 sm:px-4 rounded-full font-label text-[12px] sm:text-label-lg">
+            <span class="material-symbols-outlined text-[15px] sm:text-[16px]" aria-hidden="true">shopping_bag</span>
             <span>Add to Bag</span>
           </button>
         </div>
@@ -85,14 +85,14 @@
     if (!grid) return;
     grid.innerHTML = CATEGORIES.map(
       (cat) => `
-        <a href="shop.html?category=${cat.id}" class="group relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-light-outline-variant/60 text-left card-refined focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary block">
+        <a href="shop.html?category=${cat.id}" class="group relative aspect-[3/4] w-[46vw] min-w-[155px] max-w-[260px] shrink-0 snap-start lg:w-full lg:min-w-0 lg:max-w-none lg:shrink overflow-hidden rounded-2xl border border-light-outline-variant/60 text-left card-refined focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary block">
           <img src="${cat.image}" alt="${cat.alt}" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.05]">
           <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t ${cat.overlayClass}"></div>
-          <div class="relative z-10 h-full p-5 flex flex-col justify-end items-start">
+          <div class="relative z-10 h-full p-4 sm:p-5 flex flex-col justify-end items-start">
             <div class="w-full flex items-end justify-between gap-2">
-              <h3 class="font-headline text-[28px] leading-[30px] text-white font-semibold">${cat.title}</h3>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-grad-blush text-light-on-primary-container shrink-0 transition-transform duration-300 group-hover:translate-x-0.5">
-                <span class="material-symbols-outlined text-[17px]" aria-hidden="true">arrow_forward</span>
+              <h3 class="font-headline text-[22px] sm:text-[28px] leading-[26px] sm:leading-[30px] text-white font-semibold">${cat.title}</h3>
+              <span class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-grad-blush text-light-on-primary-container shrink-0 transition-transform duration-300 group-hover:translate-x-0.5">
+                <span class="material-symbols-outlined text-[15px] sm:text-[17px]" aria-hidden="true">arrow_forward</span>
               </span>
             </div>
           </div>
