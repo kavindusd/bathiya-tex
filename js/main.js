@@ -516,6 +516,18 @@
     startAuto();
   }
 
+  // Contact / message form (demo)
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      contactForm.reset();
+      const success = document.getElementById('contact-success');
+      if (success) success.hidden = false;
+      showToast('Message sent! We will reply soon.');
+    });
+  }
+
   // -------------------------------------------------------------------------
   // Init
   // -------------------------------------------------------------------------
