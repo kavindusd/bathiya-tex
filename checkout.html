@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Bathiya Tex</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'blush-pink': '#FFCED8',
+            'soft-rose': '#FFDDDD',
+            'warm-cream': '#FFF4DE',
+            'buttercream': '#FFE8C4',
+            'light-primary': '#79545D',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#FFCED8',
+            'light-on-primary-container': '#46272F',
+            'light-secondary': '#6C5C40',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FFE8C4',
+            'light-on-secondary-container': '#3B2E16',
+            'light-tertiary': '#715859',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#FFDDDD',
+            'light-on-tertiary-container': '#402B2C',
+            'light-background': '#FFF8F0',
+            'light-on-background': '#201B0E',
+            'light-surface': '#FFF8F0',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FFF4DE',
+            'light-surface-container': '#F8EDD7',
+            'light-surface-container-high': '#F2E7D2',
+            'light-surface-container-highest': '#ECE1CC',
+            'light-on-surface': '#201B0E',
+            'light-surface-variant': '#F0DEE1',
+            'light-on-surface-variant': '#5C4F52',
+            'light-outline': '#817476',
+            'light-outline-variant': '#E3D5D8',
+            'light-inverse-surface': '#353021',
+            'light-inverse-on-surface': '#FBF0DA',
+          },
+          fontFamily: {
+            'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'headline': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'title': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'body': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            'label': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=13">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Announcement Bar -->
+  <div class="bg-grad-announcement text-light-on-primary-container py-2 px-4 text-center border-b border-light-outline-variant/60">
+    <p class="font-label text-[11px] uppercase tracking-[0.12em]">
+      Demo Checkout · No real payment will be charged
+    </p>
+  </div>
+
+  <!-- Minimal Checkout Header -->
+  <header class="sticky top-0 z-30 bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/70">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-2.5 grid grid-cols-3 items-center">
+      <div class="flex items-center justify-start">
+        <a href="shop.html" class="inline-flex items-center gap-1.5 font-label text-[13px] text-light-on-surface-variant hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          <span class="hidden sm:inline">Continue Shopping</span>
+        </a>
+      </div>
+      <div class="flex items-center justify-center">
+        <a href="index.html" aria-label="Bathiya Tex Home" class="inline-flex items-center justify-center">
+          <img src="assets/images/logo.png" alt="Bathiya Tex" class="h-12 sm:h-14 w-auto object-contain">
+        </a>
+      </div>
+      <div class="flex items-center justify-end gap-1.5 text-light-primary">
+        <span class="material-symbols-outlined text-[17px]" aria-hidden="true">lock</span>
+        <span class="font-label text-[11px] uppercase tracking-[0.12em] hidden sm:inline">Secure Demo</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 md:px-8 py-10 lg:py-14">
+    <!-- Checkout Heading -->
+    <div class="mb-8">
+      <h1 class="font-display text-[38px] sm:text-[48px] leading-tight text-light-on-surface">Checkout</h1>
+    </div>
+
+    <!-- Empty Bag State -->
+    <div id="checkout-empty" hidden class="bg-light-surface-container-lowest rounded-2xl border border-light-outline-variant/60 p-12 text-center flex flex-col items-center gap-4">
+      <span class="material-symbols-outlined text-[48px] text-light-outline">shopping_bag</span>
+      <h2 class="font-headline text-[30px] text-light-on-surface">Your bag is empty</h2>
+      <p class="font-body text-[14px] text-light-on-surface-variant max-w-sm">Add some styles to your bag before proceeding to checkout.</p>
+      <a href="shop.html" class="bg-grad-primary text-light-on-primary px-8 py-3.5 rounded-full font-label text-[13px] tracking-wide mt-2">Browse Collection</a>
+    </div>
+
+    <!-- Checkout Form + Order Summary -->
+    <form id="checkout-form" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+      <!-- Left: Delivery & Payment -->
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <!-- Delivery Details Card -->
+        <section class="bg-light-surface-container-lowest rounded-2xl border border-light-outline-variant/60 p-6 sm:p-7 flex flex-col gap-5 shadow-xs">
+          <h2 class="font-headline text-[26px] text-light-on-surface border-b border-light-outline-variant/60 pb-3">1. Delivery Details</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label for="co-name" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Full Name *</label>
+              <input id="co-name" required type="text" placeholder="e.g. Nethmi Perera" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="co-phone" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Phone / WhatsApp *</label>
+              <input id="co-phone" required type="tel" placeholder="+94 77 123 4567" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="co-email" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Email (Optional)</label>
+              <input id="co-email" type="email" placeholder="you@example.com" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="co-address" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Street Address *</label>
+              <input id="co-address" required type="text" placeholder="House no, street, town" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="co-district" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">District *</label>
+              <select id="co-district" required class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+                <option value="Colombo">Colombo</option>
+                <option value="Gampaha">Gampaha</option>
+                <option value="Kalutara">Kalutara</option>
+                <option value="Kandy">Kandy</option>
+                <option value="Galle">Galle</option>
+                <option value="Matara">Matara</option>
+                <option value="Kurunegala">Kurunegala</option>
+                <option value="Jaffna">Jaffna</option>
+                <option value="Negombo">Negombo</option>
+                <option value="Other">Other District</option>
+              </select>
+            </div>
+            <div>
+              <label for="co-note" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Delivery Note</label>
+              <input id="co-note" type="text" placeholder="Gate code, landmark, etc." class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+        </section>
+
+        <!-- Demo Payment Gateway Card -->
+        <section class="bg-light-surface-container-lowest rounded-2xl border border-light-outline-variant/60 p-6 sm:p-7 flex flex-col gap-5 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-light-outline-variant/60 pb-3">
+            <h2 class="font-headline text-[26px] text-light-on-surface">2. Payment Method</h2>
+            <span class="px-3 py-1 rounded-full bg-buttercream text-light-on-secondary-container font-label text-[10px] uppercase tracking-[0.12em]">Demo Gateway</span>
+          </div>
+
+          <!-- Method Selector -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="cursor-pointer border border-light-outline-variant rounded-xl p-3.5 flex items-center gap-2.5 has-[:checked]:border-light-primary has-[:checked]:bg-warm-cream transition-colors">
+              <input type="radio" name="paymentMethod" value="card" checked class="text-light-primary focus:ring-light-primary">
+              <span class="font-label text-[13px]">Card (Demo)</span>
+            </label>
+            <label class="cursor-pointer border border-light-outline-variant rounded-xl p-3.5 flex items-center gap-2.5 has-[:checked]:border-light-primary has-[:checked]:bg-warm-cream transition-colors">
+              <input type="radio" name="paymentMethod" value="cod" class="text-light-primary focus:ring-light-primary">
+              <span class="font-label text-[13px]">Cash on Delivery</span>
+            </label>
+            <label class="cursor-pointer border border-light-outline-variant rounded-xl p-3.5 flex items-center gap-2.5 has-[:checked]:border-light-primary has-[:checked]:bg-warm-cream transition-colors">
+              <input type="radio" name="paymentMethod" value="bank" class="text-light-primary focus:ring-light-primary">
+              <span class="font-label text-[13px]">Bank Transfer</span>
+            </label>
+          </div>
+
+          <!-- Card Demo Fields -->
+          <div id="panel-card" class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+            <div class="sm:col-span-2 bg-warm-cream/70 border border-light-outline-variant/60 rounded-xl px-4 py-2.5 text-[12px] text-light-on-surface-variant flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-light-primary">info</span>
+              <span>Simulated payment — use any dummy card details (e.g. <code class="font-mono font-semibold">4242 4242 4242 4242</code>).</span>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="card-name" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Name on Card</label>
+              <input id="card-name" type="text" placeholder="NETHMI PERERA" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div class="sm:col-span-2">
+              <label for="card-number" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Card Number</label>
+              <input id="card-number" type="text" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] tracking-wider tabular-nums focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="card-expiry" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">Expiry Date</label>
+              <input id="card-expiry" type="text" inputmode="numeric" maxlength="5" placeholder="12/28" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] tabular-nums focus:border-light-primary focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="card-cvv" class="block font-label text-[11px] uppercase tracking-[0.1em] text-light-on-surface-variant mb-1.5">CVV</label>
+              <input id="card-cvv" type="password" inputmode="numeric" maxlength="4" placeholder="123" class="w-full rounded-xl border-light-outline-variant bg-light-surface/50 px-4 py-2.5 text-[14px] tabular-nums focus:border-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+
+          <!-- COD Panel -->
+          <div id="panel-cod" hidden class="bg-warm-cream/70 border border-light-outline-variant/60 rounded-xl p-4 text-[13.5px] text-light-on-surface-variant">
+            Pay with cash when your Bathiya Tex order arrives at your doorstep (2–4 working days across Sri Lanka).
+          </div>
+
+          <!-- Bank Transfer Panel -->
+          <div id="panel-bank" hidden class="bg-warm-cream/70 border border-light-outline-variant/60 rounded-xl p-4 text-[13.5px] text-light-on-surface-variant flex flex-col gap-1.5">
+            <p class="font-semibold text-light-on-surface">Demo Bank Details</p>
+            <p>Bank: Commercial Bank (Demo Branch)</p>
+            <p>Account Name: Bathiya Tex (Pvt) Ltd</p>
+            <p>Account No: <span class="tabular-nums font-semibold">8000 1234 5678</span></p>
+          </div>
+        </section>
+
+        <button id="co-submit-btn" type="submit" class="bg-grad-primary w-full inline-flex items-center justify-center gap-2 text-light-on-primary py-4 px-8 rounded-full font-label text-[14px] tracking-wide">
+          <span class="material-symbols-outlined text-[19px]">lock</span>
+          <span id="co-submit-text">Complete Demo Payment</span>
+        </button>
+      </div>
+
+      <!-- Right: Order Summary -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-24 bg-light-surface-container-lowest rounded-2xl border border-light-outline-variant/60 p-6 sm:p-7 flex flex-col gap-5 shadow-xs">
+        <h2 class="font-headline text-[26px] text-light-on-surface border-b border-light-outline-variant/60 pb-3">Order Summary</h2>
+        <div id="co-items" class="flex flex-col gap-4 max-h-[380px] overflow-y-auto pr-1"></div>
+        <div class="border-t border-light-outline-variant/60 pt-4 flex flex-col gap-2.5 text-[14px]">
+          <div class="flex justify-between text-light-on-surface-variant">
+            <span>Subtotal</span>
+            <span id="co-subtotal" class="tabular-nums font-medium text-light-on-surface">LKR 0</span>
+          </div>
+          <div class="flex justify-between text-light-on-surface-variant">
+            <span>Islandwide Delivery</span>
+            <span id="co-delivery" class="tabular-nums font-medium text-light-on-surface">LKR 400</span>
+          </div>
+          <div class="flex justify-between items-baseline border-t border-light-outline-variant/60 pt-3 mt-1">
+            <span class="font-headline text-[24px] text-light-on-surface font-semibold">Total</span>
+            <span id="co-total" class="font-label text-[20px] text-light-primary tabular-nums font-bold">LKR 0</span>
+          </div>
+        </div>
+      </aside>
+    </form>
+
+    <!-- Order Confirmation Screen -->
+    <div id="checkout-success" hidden class="max-w-2xl mx-auto bg-light-surface-container-lowest rounded-2xl border border-light-outline-variant/60 p-8 sm:p-12 text-center flex flex-col items-center gap-4 shadow-sm">
+      <div class="w-16 h-16 rounded-full bg-grad-blush text-light-on-primary-container inline-flex items-center justify-center mb-1">
+        <span class="material-symbols-outlined text-[34px]">check_circle</span>
+      </div>
+      <span class="px-3.5 py-1 rounded-full bg-warm-cream text-light-on-secondary-container font-label text-[11px] uppercase tracking-[0.14em]">Demo Order Confirmed</span>
+      <h2 class="font-display text-[36px] sm:text-[44px] leading-tight text-light-on-surface">Thank you for your order!</h2>
+      <p class="font-body text-[15px] text-light-on-surface-variant max-w-md">
+        Order <span id="co-order-id" class="font-semibold text-light-primary tabular-nums"></span> has been recorded in demo mode. No real payment was charged.
+      </p>
+      <div id="co-receipt" class="w-full text-left bg-warm-cream/60 border border-light-outline-variant/60 rounded-xl p-5 my-2 flex flex-col gap-1.5 text-[13.5px]"></div>
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="index.html" class="bg-grad-primary text-light-on-primary px-8 py-3.5 rounded-full font-label text-[13px] tracking-wide">Back to Home</a>
+        <a href="shop.html" class="bg-grad-blush text-light-on-primary-container px-7 py-3.5 rounded-full font-label text-[13px] tracking-wide border border-white/70">Continue Shopping</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/data.js?v=13"></script>
+  <script src="js/checkout.js?v=13"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+/* Bathiya TX — Refined Minimal Boutique Styles & Gradients */
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Signature Refined Gradients (using exact brand palette) */
+.bg-grad-announcement {
+  background: linear-gradient(90deg, #FFCED8 0%, #FFDDDD 45%, #FFE8C4 100%);
+}
+
+.bg-grad-primary {
+  background: linear-gradient(135deg, #79545D 0%, #5B3841 100%);
+  box-shadow: 0 6px 18px -6px rgba(70, 39, 47, 0.35);
+  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 220ms cubic-bezier(0.2, 0, 0, 1),
+    filter 200ms ease-out;
+}
+
+.bg-grad-primary:hover {
+  background: linear-gradient(135deg, #6B464F 0%, #46272F 100%);
+  box-shadow: 0 10px 24px -6px rgba(70, 39, 47, 0.45);
+  transform: translateY(-1px);
+}
+
+.bg-grad-blush {
+  background: linear-gradient(135deg, #FFCED8 0%, #FFDDDD 55%, #FFE8C4 100%);
+  box-shadow: 0 6px 16px -6px rgba(121, 84, 93, 0.22);
+  transition: transform 200ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 220ms cubic-bezier(0.2, 0, 0, 1),
+    filter 200ms ease-out;
+}
+
+.bg-grad-blush:hover {
+  filter: brightness(0.98);
+  box-shadow: 0 10px 22px -6px rgba(121, 84, 93, 0.3);
+  transform: translateY(-1px);
+}
+
+.bg-grad-soft-section {
+  background: linear-gradient(180deg, #FFF8F0 0%, #FFF4DE 55%, #FFF8F0 100%);
+}
+
+.bg-grad-butter-rose {
+  background: linear-gradient(135deg, #FFE8C4 0%, #FFF4DE 48%, #FFDDDD 100%);
+}
+
+.bg-grad-story {
+  background: linear-gradient(135deg, #FFDDDD 0%, #FFCED8 52%, #FFE8C4 100%);
+}
+
+.bg-grad-footer {
+  background: linear-gradient(180deg, #F8EDD7 0%, #F2E7D2 100%);
+}
+
+.bg-grad-card-btn {
+  background: linear-gradient(135deg, #FFF4DE 0%, #FFDDDD 100%);
+  transition: all 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.bg-grad-card-btn:hover {
+  background: linear-gradient(135deg, #79545D 0%, #5B3841 100%);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 8px 20px -6px rgba(70, 39, 47, 0.35);
+}
+
+/* Soft minimal elevation */
+.card-refined {
+  box-shadow: 0 2px 12px -4px rgba(32, 27, 14, 0.05);
+  transition: transform 280ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 280ms cubic-bezier(0.2, 0, 0, 1),
+    border-color 220ms ease-out;
+}
+
+.card-refined:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -12px rgba(70, 39, 47, 0.14);
+  border-color: #D3C2C5;
+}
+
+/* Nav link delicate underline */
+.nav-link {
+  position: relative;
+  padding-bottom: 2px;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 1.5px;
+  background: linear-gradient(90deg, #79545D, #FFCED8);
+  transition: width 220ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  width: 100%;
+}
+
+/* Hide scrollbars cleanly on horizontal chip rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle serif italic accent */
+.editorial-italic {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Hero Carousel Cross-Fade */
+.hero-slide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 700ms cubic-bezier(0.2, 0, 0, 1), visibility 700ms;
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: rgba(121, 84, 93, 0.3);
+  transition: width 280ms cubic-bezier(0.2, 0, 0, 1), background-color 280ms ease;
+}
+
+.hero-dot.is-active {
+  width: 28px;
+  background: linear-gradient(90deg, #79545D 0%, #5B3841 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    transition: none;
+  }
+}

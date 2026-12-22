@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — Bathiya Tex</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'blush-pink': '#FFCED8',
+            'soft-rose': '#FFDDDD',
+            'warm-cream': '#FFF4DE',
+            'buttercream': '#FFE8C4',
+            'light-primary': '#79545D',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#FFCED8',
+            'light-on-primary-container': '#46272F',
+            'light-secondary': '#6C5C40',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FFE8C4',
+            'light-on-secondary-container': '#3B2E16',
+            'light-tertiary': '#715859',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#FFDDDD',
+            'light-on-tertiary-container': '#402B2C',
+            'light-background': '#FFF8F0',
+            'light-on-background': '#201B0E',
+            'light-surface': '#FFF8F0',
+            'light-surface-dim': '#E3D9C4',
+            'light-surface-bright': '#FFF8F0',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FFF4DE',
+            'light-surface-container': '#F8EDD7',
+            'light-surface-container-high': '#F2E7D2',
+            'light-surface-container-highest': '#ECE1CC',
+            'light-on-surface': '#201B0E',
+            'light-surface-variant': '#F0DEE1',
+            'light-on-surface-variant': '#5C4F52',
+            'light-outline': '#817476',
+            'light-outline-variant': '#E3D5D8',
+            'light-inverse-surface': '#353021',
+            'light-inverse-on-surface': '#FBF0DA',
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '10px',
+            'md': '14px',
+            'lg': '20px',
+            'xl': '28px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '80px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'headline': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'title': ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            'body': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            'label': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['58px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '600' }],
+            'display-lg-mobile': ['38px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.4px', fontWeight: '600' }],
+            'headline-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'title-lg': ['24px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+            'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['15px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['13.5px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-sm': ['11px', { lineHeight: '15px', letterSpacing: '0.6px', fontWeight: '600' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=12">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Announcement Bar -->
+  <div class="bg-grad-announcement text-light-on-primary-container py-2 px-gutter-md text-center border-b border-light-outline-variant/60">
+    <p class="font-label text-label-sm uppercase tracking-[0.12em]">
+      Islandwide Cash on Delivery · Free delivery over LKR 7,500
+    </p>
+  </div>
+
+  <!-- Site Header (Hamburger left · Centered Logo · Actions right) -->
+  <header class="sticky top-0 z-30 bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant/70">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-2.5 grid grid-cols-3 items-center">
+      <div class="flex items-center justify-start">
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low/85 border border-light-outline-variant/60 text-light-on-surface hover:bg-blush-pink hover:text-light-on-primary-container transition-colors">
+          <span class="material-symbols-outlined text-[21px]">menu</span>
+        </button>
+      </div>
+
+      <div class="flex items-center justify-center">
+        <a href="index.html" aria-label="Bathiya Tex Home" class="inline-flex items-center justify-center rounded-sm">
+          <img src="assets/images/logo.png" alt="Bathiya Tex" class="h-12 sm:h-14 w-auto object-contain">
+        </a>
+      </div>
+
+      <div class="flex items-center justify-end gap-2.5">
+        <button id="search-open-btn" type="button" aria-label="Search Bathiya Tex catalog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low/85 border border-light-outline-variant/60 text-light-on-surface hover:bg-blush-pink hover:text-light-on-primary-container transition-colors">
+          <span class="material-symbols-outlined text-[19px]">search</span>
+        </button>
+        <div class="relative inline-flex items-center">
+          <button id="bag-open-btn" type="button" aria-label="Open shopping bag" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low/85 border border-light-outline-variant/60 text-light-on-surface hover:bg-blush-pink hover:text-light-on-primary-container transition-colors">
+            <span class="material-symbols-outlined text-[19px]">shopping_bag</span>
+          </button>
+          <span id="bag-count-badge" role="status" aria-live="polite" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-grad-primary text-light-on-primary font-label text-[10px] tabular-nums shadow-sm">
+            <span id="bag-count-text">0</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Breadcrumb -->
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-6 pb-2">
+      <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 font-label text-label-sm text-light-on-surface-variant">
+        <a href="index.html" class="hover:text-light-primary transition-colors">Home</a>
+        <span aria-hidden="true">/</span>
+        <a id="pd-cat-link" href="shop.html" class="hover:text-light-primary transition-colors">Shop</a>
+        <span aria-hidden="true">/</span>
+        <span id="pd-breadcrumb-name" class="text-light-on-surface">Product</span>
+      </nav>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8 lg:py-12">
+      <div id="product-detail" class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <!-- Product Image -->
+        <div class="lg:col-span-6">
+          <div class="aspect-[3/4] w-full rounded-2xl overflow-hidden bg-warm-cream border border-light-outline-variant/60 shadow-sm">
+            <img id="pd-image" src="" alt="" class="w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="lg:col-span-6 flex flex-col gap-6 lg:pt-4">
+          <div class="flex flex-col gap-2">
+            <h1 id="pd-title" class="font-display text-[36px] leading-[40px] sm:text-[46px] sm:leading-[50px] text-light-on-surface"></h1>
+            <p id="pd-price" class="font-label text-[22px] text-light-primary tabular-nums font-semibold pt-1"></p>
+          </div>
+
+          <p id="pd-desc" class="font-body text-body-lg text-light-on-surface-variant max-w-prose"></p>
+
+          <div class="border-t border-light-outline-variant/60 pt-5 flex flex-col gap-5">
+            <div>
+              <p class="font-label text-label-sm uppercase tracking-[0.12em] text-light-on-surface-variant mb-2">
+                Color: <span id="pd-color" class="text-light-on-surface font-semibold"></span>
+              </p>
+            </div>
+
+            <div>
+              <p class="font-label text-label-sm uppercase tracking-[0.12em] text-light-on-surface-variant mb-2.5">Select Size</p>
+              <div id="pd-sizes" class="flex flex-wrap gap-2.5"></div>
+            </div>
+
+            <div>
+              <p class="font-label text-label-sm uppercase tracking-[0.12em] text-light-on-surface-variant mb-2.5">Quantity</p>
+              <div class="inline-flex items-center gap-4 border border-light-outline-variant rounded-full px-4 py-2 bg-light-surface-container-lowest">
+                <button id="pd-qty-dec" type="button" aria-label="Decrease quantity" class="text-light-on-surface hover:text-light-primary text-lg leading-none px-1">−</button>
+                <span id="pd-qty-val" class="font-label text-label-lg tabular-nums min-w-[20px] text-center">1</span>
+                <button id="pd-qty-inc" type="button" aria-label="Increase quantity" class="text-light-on-surface hover:text-light-primary text-lg leading-none px-1">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-2">
+            <button id="pd-add-btn" type="button" class="bg-grad-primary flex-1 inline-flex items-center justify-center gap-2 text-light-on-primary py-4 px-7 rounded-full font-label text-label-lg tracking-wide">
+              <span class="material-symbols-outlined text-[19px]">shopping_bag</span>
+              <span>Add to Bag</span>
+            </button>
+            <a id="pd-wa-btn" href="#" target="_blank" rel="noopener" class="bg-grad-blush inline-flex items-center justify-center gap-2 text-light-on-primary-container py-4 px-7 rounded-full font-label text-label-lg tracking-wide border border-white/70">
+              <span class="material-symbols-outlined text-[19px]">chat</span>
+              <span>Order via WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="bg-warm-cream/80 border border-light-outline-variant/60 rounded-2xl p-4 flex flex-wrap gap-x-6 gap-y-2 text-light-on-surface-variant mt-2">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[17px] text-light-primary">local_shipping</span>
+              <span class="font-label text-label-sm">2–4 Day Islandwide Delivery</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[17px] text-light-primary">payments</span>
+              <span class="font-label text-label-sm">Cash on Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Not Found State -->
+      <div id="product-not-found" hidden class="py-20 text-center flex flex-col items-center gap-4">
+        <span class="material-symbols-outlined text-[48px] text-light-outline">checkroom</span>
+        <h2 class="font-headline text-headline-lg text-light-on-surface">Product not found</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant">This item may have moved or is no longer available.</p>
+        <a href="shop.html" class="bg-grad-primary text-light-on-primary px-7 py-3 rounded-full font-label text-label-lg mt-2">Browse All Products</a>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="bg-grad-soft-section border-t border-light-outline-variant/60 py-16">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="flex items-end justify-between gap-4 mb-10">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">You May Also Like</h2>
+          <a id="related-view-all" href="shop.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:gap-2.5 transition-all">
+            <span>View All</span>
+            <span class="material-symbols-outlined text-[17px]">arrow_forward</span>
+          </a>
+        </div>
+        <div id="related-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="bg-grad-footer border-t border-light-outline-variant/70">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-5 flex flex-col gap-3">
+        <span class="font-headline text-[32px] leading-none text-light-on-surface font-semibold">Bathiya Tex</span>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-sm">
+          Everyday Sri Lankan clothing boutique for ladies, teens, kids, and babies.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-2">
+        <h3 class="font-label text-label-sm uppercase tracking-[0.14em] text-light-primary mb-1">Shop</h3>
+        <a href="shop.html?category=ladies" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors">Ladies</a>
+        <a href="shop.html?category=girls" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors">Teens</a>
+        <a href="shop.html?category=boys" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors">Kids</a>
+        <a href="shop.html?category=baby" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors">Babies</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-2">
+        <h3 class="font-label text-label-sm uppercase tracking-[0.14em] text-light-primary mb-1">Sri Lanka Orders</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant">Cash on Delivery &amp; Bank Transfer</p>
+        <p class="font-body text-body-md text-light-on-surface-variant">WhatsApp Orders: +94 77 458 2910</p>
+        <p class="font-label text-label-sm text-light-on-surface-variant/80 pt-2">© 2026 Bathiya Tex. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Navigation Drawer -->
+  <div id="mobile-menu-drawer" hidden class="fixed inset-0 z-50">
+    <div id="mobile-menu-backdrop" class="absolute inset-0 bg-light-on-background/35 backdrop-blur-xs"></div>
+    <nav aria-label="Main navigation" class="relative w-80 max-w-[85vw] h-full bg-light-surface border-r border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg shadow-xl">
+      <div class="flex items-center justify-between border-b border-light-outline-variant/70 pb-gutter-md">
+        <img src="assets/images/logo.png" alt="Bathiya Tex" class="h-11 w-auto object-contain">
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low hover:bg-blush-pink transition-colors">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-4 font-label text-label-lg">
+        <a href="index.html" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">Home</a>
+        <a href="shop.html?category=ladies" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">Ladies</a>
+        <a href="shop.html?category=girls" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">Teens</a>
+        <a href="shop.html?category=boys" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">Kids</a>
+        <a href="shop.html?category=baby" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">Babies</a>
+        <a href="shop.html" class="mobile-nav-link text-light-on-surface-variant hover:text-light-primary">All Products</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="search-modal" hidden class="fixed inset-0 z-50 flex items-start justify-center pt-16 px-gutter-md">
+    <div id="search-backdrop" class="absolute inset-0 bg-light-on-background/35 backdrop-blur-xs"></div>
+    <div class="relative w-full max-w-2xl bg-light-surface rounded-2xl border border-light-outline-variant shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-light-outline-variant/70 flex items-center gap-3">
+        <span class="material-symbols-outlined text-[22px] text-light-primary">search</span>
+        <input id="search-input" type="search" placeholder="Search dresses, tees, shorts, baby sets, colors..." class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-lg text-light-on-surface placeholder:text-light-outline">
+        <button id="search-close-btn" type="button" aria-label="Close search" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low hover:bg-blush-pink transition-colors">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="search-results" class="max-h-[60vh] overflow-y-auto p-4 flex flex-col gap-2"></div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Slide-Over Drawer -->
+  <div id="bag-drawer" hidden class="fixed inset-0 z-50 flex justify-end">
+    <div id="bag-backdrop" class="absolute inset-0 bg-light-on-background/35 backdrop-blur-xs"></div>
+    <aside aria-label="Shopping bag" class="relative w-full max-w-md h-full bg-light-surface border-l border-light-outline-variant flex flex-col shadow-2xl">
+      <div class="p-6 border-b border-light-outline-variant/70 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="font-headline text-[28px] text-light-on-surface">Your Bag</span>
+          <span id="bag-drawer-count" class="font-label text-[11px] px-2.5 py-0.5 rounded-full bg-grad-blush text-light-on-primary-container tabular-nums">0</span>
+        </div>
+        <button id="bag-close-btn" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low hover:bg-blush-pink transition-colors">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div id="bag-items" class="flex-1 overflow-y-auto p-6 flex flex-col gap-4"></div>
+      <div class="p-6 border-t border-light-outline-variant/70 bg-light-surface-container-low flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">Subtotal</span>
+          <span id="bag-subtotal" class="font-label text-[17px] text-light-on-surface tabular-nums font-semibold">LKR 0</span>
+        </div>
+        <p class="font-label text-label-sm text-light-on-surface-variant">Delivery calculated at checkout.</p>
+        <a href="checkout.html" class="bg-grad-primary w-full inline-flex items-center justify-center gap-2 text-light-on-primary py-3.5 px-6 rounded-full font-label text-label-lg tracking-wide">
+          <span class="material-symbols-outlined text-[18px]">lock</span>
+          <span>Proceed to Checkout</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/94774582910"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Bathiya Tex on WhatsApp"
+    class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] text-white shadow-[0_8px_24px_-4px_rgba(37,211,102,0.55)] inline-flex items-center justify-center hover:scale-105 transition-transform duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 6.99c0 5.46-4.44 9.88-9.89 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <!-- Toast Notification -->
+  <div id="bag-toast" hidden class="fixed bottom-24 right-6 z-50 bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 rounded-full shadow-xl flex items-center gap-2">
+    <span class="material-symbols-outlined text-[18px] text-blush-pink" aria-hidden="true">check_circle</span>
+    <span id="bag-toast-text" class="font-label text-label-lg">Added to your bag</span>
+  </div>
+
+  <script src="js/data.js?v=12"></script>
+  <script src="js/main.js?v=12"></script>
+  <script src="js/product.js?v=12"></script>
+</body>
+</html>
