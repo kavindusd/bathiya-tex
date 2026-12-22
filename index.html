@@ -102,7 +102,7 @@
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=15">
 </head>
 <body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
 
@@ -296,26 +296,26 @@
           </div>
         </div>
 
-        <!-- Carousel Prev / Next Arrows -->
+        <!-- Carousel Prev / Next Arrows (minimal) -->
         <button
           id="hero-prev-btn"
           type="button"
           aria-label="Previous slide"
-          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface/80 backdrop-blur-sm border border-white/80 text-light-on-surface hover:bg-blush-pink hover:text-light-on-primary-container transition-colors absolute left-3 sm:left-4 lg:left-6 top-1/2 -translate-y-1/2 z-30 shadow-sm cursor-pointer"
+          class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-surface/40 backdrop-blur-xs text-light-on-surface/80 hover:bg-light-surface/80 hover:text-light-primary transition-colors absolute left-2 sm:left-4 lg:left-5 top-1/2 -translate-y-1/2 z-30 cursor-pointer"
         >
-          <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+          <span class="material-symbols-outlined text-[18px]">chevron_left</span>
         </button>
         <button
           id="hero-next-btn"
           type="button"
           aria-label="Next slide"
-          class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface/80 backdrop-blur-sm border border-white/80 text-light-on-surface hover:bg-blush-pink hover:text-light-on-primary-container transition-colors absolute right-3 sm:right-4 lg:right-6 top-1/2 -translate-y-1/2 z-30 shadow-sm cursor-pointer"
+          class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-surface/40 backdrop-blur-xs text-light-on-surface/80 hover:bg-light-surface/80 hover:text-light-primary transition-colors absolute right-2 sm:right-4 lg:right-5 top-1/2 -translate-y-1/2 z-30 cursor-pointer"
         >
-          <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
         </button>
 
-        <!-- Carousel Pagination Dots -->
-        <div role="tablist" aria-label="Hero banner slides" class="absolute bottom-5 left-1/2 -translate-x-1/2 z-30 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface/75 backdrop-blur-sm border border-white/80 shadow-sm">
+        <!-- Carousel Pagination Dots (minimal) -->
+        <div role="tablist" aria-label="Hero banner slides" class="absolute bottom-3 sm:bottom-5 left-1/2 -translate-x-1/2 z-30 inline-flex items-center gap-1.5">
           <button type="button" role="tab" aria-label="Show family collection slide" aria-selected="true" data-hero-dot="0" class="hero-dot is-active"></button>
           <button type="button" role="tab" aria-label="Show Dusty Rose dress offer slide" aria-selected="false" data-hero-dot="1" class="hero-dot"></button>
           <button type="button" role="tab" aria-label="Show Periwinkle teen tee offer slide" aria-selected="false" data-hero-dot="2" class="hero-dot"></button>
@@ -442,7 +442,7 @@
         aria-hidden="true"
         class="pointer-events-none select-none absolute -top-4 -right-10 sm:-top-6 sm:-right-12 lg:-top-8 lg:-right-16 w-[200px] sm:w-[270px] lg:w-[340px] h-auto -scale-x-100 z-20 drop-shadow-[0_12px_20px_rgba(70,39,47,0.22)]"
       >
-      <div class="relative w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
+      <div class="relative w-full aspect-[4/3] min-h-[280px] max-h-[400px] sm:aspect-auto sm:max-h-none sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
         <img
           src="assets/images/hero/ladies-spotlight-banner.jpg"
           alt="Ivory Floral Smocked Midi Dress at Bathiya TX"
@@ -451,18 +451,18 @@
         >
         <div
           aria-hidden="true"
-          class="absolute inset-0 bg-gradient-to-t from-light-surface/95 via-light-surface/45 to-transparent lg:bg-gradient-to-r lg:from-warm-cream/90 lg:via-warm-cream/35 lg:to-transparent"
+          class="absolute inset-0 bg-gradient-to-t from-light-surface/90 via-light-surface/35 to-transparent lg:bg-gradient-to-r lg:from-warm-cream/90 lg:via-warm-cream/35 lg:to-transparent"
         ></div>
 
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-page-margin py-14 lg:py-20">
-          <div class="max-w-xl flex flex-col items-start gap-6">
-            <h2 class="font-display text-[42px] leading-[1.06] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-md md:px-page-margin py-8 sm:py-14 lg:py-20">
+          <div class="max-w-[75%] sm:max-w-xl flex flex-col items-start gap-3 sm:gap-6">
+            <h2 class="font-display text-[28px] leading-[30px] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
               Effortless <span class="editorial-italic text-light-primary">Floral</span> Dresses for Warm Days
             </h2>
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="shop.html?category=ladies" class="bg-grad-primary inline-flex items-center justify-center gap-2 text-light-on-primary px-8 py-4 rounded-full font-label text-label-lg tracking-wide">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3 pt-0.5 sm:pt-1">
+              <a href="shop.html?category=ladies" class="bg-grad-primary inline-flex items-center justify-center gap-1.5 sm:gap-2 text-light-on-primary px-5 py-2.5 sm:px-8 sm:py-4 rounded-full font-label text-[12px] sm:text-label-lg tracking-wide">
                 <span>Explore Ladies</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                <span class="material-symbols-outlined text-[15px] sm:text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
             </div>
           </div>
@@ -494,7 +494,7 @@
         aria-hidden="true"
         class="pointer-events-none select-none absolute -top-4 -right-10 sm:-top-6 sm:-right-12 lg:-top-8 lg:-right-16 w-[200px] sm:w-[270px] lg:w-[340px] h-auto -scale-x-100 z-20 drop-shadow-[0_12px_20px_rgba(70,39,47,0.22)]"
       >
-      <div class="relative w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
+      <div class="relative w-full aspect-[4/3] min-h-[280px] max-h-[400px] sm:aspect-auto sm:max-h-none sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
         <img
           src="assets/images/hero/teen-spotlight-banner.jpg"
           alt="Teens wearing Bathiya TX graphic and striped cotton tees"
@@ -503,18 +503,18 @@
         >
         <div
           aria-hidden="true"
-          class="absolute inset-0 bg-gradient-to-t from-light-surface/95 via-light-surface/45 to-transparent lg:bg-gradient-to-r lg:from-light-surface/90 lg:via-light-surface/35 lg:to-transparent"
+          class="absolute inset-0 bg-gradient-to-t from-light-surface/90 via-light-surface/35 to-transparent lg:bg-gradient-to-r lg:from-light-surface/90 lg:via-light-surface/35 lg:to-transparent"
         ></div>
 
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-page-margin py-14 lg:py-20">
-          <div class="max-w-xl flex flex-col items-start gap-6">
-            <h2 class="font-display text-[42px] leading-[1.06] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-md md:px-page-margin py-8 sm:py-14 lg:py-20">
+          <div class="max-w-[75%] sm:max-w-xl flex flex-col items-start gap-3 sm:gap-6">
+            <h2 class="font-display text-[28px] leading-[30px] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
               Soft Combed Cotton for <span class="editorial-italic text-light-primary">Sunny</span> Weekends
             </h2>
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="shop.html?category=girls" class="bg-grad-primary inline-flex items-center justify-center gap-2 text-light-on-primary px-8 py-4 rounded-full font-label text-label-lg tracking-wide">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3 pt-0.5 sm:pt-1">
+              <a href="shop.html?category=girls" class="bg-grad-primary inline-flex items-center justify-center gap-1.5 sm:gap-2 text-light-on-primary px-5 py-2.5 sm:px-8 sm:py-4 rounded-full font-label text-[12px] sm:text-label-lg tracking-wide">
                 <span>Shop Teens</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                <span class="material-symbols-outlined text-[15px] sm:text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
             </div>
           </div>
@@ -548,7 +548,7 @@
         aria-hidden="true"
         class="pointer-events-none select-none absolute -top-4 -right-10 sm:-top-6 sm:-right-12 lg:-top-8 lg:-right-16 w-[200px] sm:w-[270px] lg:w-[340px] h-auto -scale-x-100 z-20 drop-shadow-[0_12px_20px_rgba(70,39,47,0.22)]"
       >
-      <div class="relative w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
+      <div class="relative w-full aspect-[4/3] min-h-[280px] max-h-[400px] sm:aspect-auto sm:max-h-none sm:min-h-[520px] lg:min-h-[580px] flex items-end lg:items-center">
         <img
           src="assets/images/hero/baby-kids-banner.jpg"
           alt="Brothers wearing Bathiya TX maroon raglan henley tee and denim teddy dungaree set"
@@ -557,20 +557,20 @@
         >
         <div
           aria-hidden="true"
-          class="absolute inset-0 bg-gradient-to-t from-light-surface/95 via-light-surface/45 to-transparent lg:bg-gradient-to-r lg:from-warm-cream/90 lg:via-warm-cream/35 lg:to-transparent"
+          class="absolute inset-0 bg-gradient-to-t from-light-surface/90 via-light-surface/35 to-transparent lg:bg-gradient-to-r lg:from-warm-cream/90 lg:via-warm-cream/35 lg:to-transparent"
         ></div>
 
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-page-margin py-14 lg:py-20">
-          <div class="max-w-xl flex flex-col items-start gap-6">
-            <h2 class="font-display text-[42px] leading-[1.06] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-gutter-md md:px-page-margin py-8 sm:py-14 lg:py-20">
+          <div class="max-w-[75%] sm:max-w-xl flex flex-col items-start gap-3 sm:gap-6">
+            <h2 class="font-display text-[28px] leading-[30px] sm:text-[54px] lg:text-[64px] lg:leading-[1.03] tracking-[-0.02em] text-light-on-surface text-balance">
               Kids &amp; Babies <span class="editorial-italic text-light-primary">Corner</span>
             </h2>
-            <div class="flex flex-wrap items-center gap-3 pt-1">
-              <a href="shop.html?category=boys" class="bg-grad-primary inline-flex items-center justify-center gap-2 text-light-on-primary px-8 py-4 rounded-full font-label text-label-lg tracking-wide">
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3 pt-0.5 sm:pt-1">
+              <a href="shop.html?category=boys" class="bg-grad-primary inline-flex items-center justify-center gap-1.5 sm:gap-2 text-light-on-primary px-5 py-2.5 sm:px-8 sm:py-4 rounded-full font-label text-[12px] sm:text-label-lg tracking-wide">
                 <span>Shop Kids</span>
-                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                <span class="material-symbols-outlined text-[15px] sm:text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
-              <a href="shop.html?category=baby" class="bg-grad-blush inline-flex items-center justify-center gap-2 text-light-on-primary-container px-8 py-4 rounded-full font-label text-label-lg tracking-wide border border-white/70">
+              <a href="shop.html?category=baby" class="bg-grad-blush hidden sm:inline-flex items-center justify-center gap-2 text-light-on-primary-container px-8 py-4 rounded-full font-label text-label-lg tracking-wide border border-white/70">
                 Shop Babies
               </a>
             </div>
