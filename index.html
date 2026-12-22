@@ -158,7 +158,7 @@
         aria-hidden="true"
         class="pointer-events-none select-none absolute -top-4 -left-10 sm:-top-6 sm:-left-12 lg:-top-8 lg:-left-16 w-[220px] sm:w-[300px] lg:w-[380px] h-auto z-20 drop-shadow-[0_12px_20px_rgba(70,39,47,0.22)]"
       >
-      <div class="relative w-full min-h-[540px] sm:min-h-[600px] lg:min-h-[680px]">
+      <div class="relative w-full aspect-[4/3] min-h-[300px] max-h-[420px] sm:aspect-auto sm:max-h-none sm:min-h-[600px] lg:min-h-[680px]">
 
         <!-- Slide 1: Gents Offer Banner -->
         <div class="hero-slide is-active absolute inset-0 flex items-end lg:items-center z-10 opacity-100 visible" data-slide-index="0" aria-hidden="false">
@@ -167,33 +167,33 @@
             alt="Bathiya Tex gents offer banner"
             class="absolute inset-0 w-full h-full object-cover object-top lg:object-[64%_20%]"
           >
-          <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-page-margin pt-16 pb-16 lg:py-section">
-            <div class="max-w-lg flex flex-col items-start gap-4">
-              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-grad-primary text-light-on-primary font-label text-label-sm uppercase tracking-[0.14em] shadow-sm">
-                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">local_offer</span>
+          <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8 sm:pt-16 sm:pb-16 lg:py-section">
+            <div class="max-w-xs sm:max-w-lg flex flex-col items-start gap-2.5 sm:gap-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-grad-primary text-light-on-primary font-label text-[10px] sm:text-label-sm uppercase tracking-[0.14em] shadow-sm">
+                <span class="material-symbols-outlined text-[13px] sm:text-[14px]" aria-hidden="true">local_offer</span>
                 Limited Offer · Save 15%
               </span>
 
-              <h1 class="font-display text-display-lg-mobile sm:text-[46px] sm:leading-[50px] lg:text-display-lg text-white drop-shadow-[0_2px_12px_rgba(32,27,14,0.55)] text-balance">
+              <h1 class="font-display text-[30px] leading-[32px] sm:text-[46px] sm:leading-[50px] lg:text-display-lg text-white drop-shadow-[0_2px_12px_rgba(32,27,14,0.55)] text-balance">
                 Classic <span class="editorial-italic text-blush-pink">Gents</span> Collection
               </h1>
 
-              <div class="flex flex-wrap items-baseline gap-3 drop-shadow-[0_2px_8px_rgba(32,27,14,0.55)]">
-                <span class="font-headline text-[34px] leading-none font-semibold text-white tabular-nums">LKR 3,850</span>
-                <span class="font-label text-[16px] text-white/80 line-through tabular-nums">LKR 4,500</span>
+              <div class="flex flex-wrap items-baseline gap-2.5 sm:gap-3 drop-shadow-[0_2px_8px_rgba(32,27,14,0.55)]">
+                <span class="font-headline text-[26px] sm:text-[34px] leading-none font-semibold text-white tabular-nums">LKR 3,850</span>
+                <span class="font-label text-[14px] sm:text-[16px] text-white/80 line-through tabular-nums">LKR 4,500</span>
               </div>
 
-              <div class="flex flex-wrap items-center gap-3 pt-1">
+              <div class="flex flex-wrap items-center gap-2 sm:gap-3 pt-1">
                 <a
                   href="shop.html?collection=sale"
-                  class="bg-grad-primary inline-flex items-center justify-center gap-2 text-light-on-primary px-7 py-3.5 rounded-full font-label text-label-lg tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-warm-cream"
+                  class="bg-grad-primary inline-flex items-center justify-center gap-1.5 sm:gap-2 text-light-on-primary px-5 py-2.5 sm:px-7 sm:py-3.5 rounded-full font-label text-[12px] sm:text-label-lg tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-warm-cream"
                 >
                   <span>Shop This Offer</span>
-                  <span class="material-symbols-outlined text-[17px]" aria-hidden="true">arrow_forward</span>
+                  <span class="material-symbols-outlined text-[15px] sm:text-[17px]" aria-hidden="true">arrow_forward</span>
                 </a>
                 <a
                   href="shop.html"
-                  class="bg-grad-blush inline-flex items-center justify-center gap-2 text-light-on-primary-container px-7 py-3.5 rounded-full font-label text-label-lg tracking-wide border border-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-warm-cream"
+                  class="bg-grad-blush hidden sm:inline-flex items-center justify-center gap-2 text-light-on-primary-container px-7 py-3.5 rounded-full font-label text-label-lg tracking-wide border border-white/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-warm-cream"
                 >
                   Shop Collection
                 </a>
@@ -320,8 +320,8 @@
           <button type="button" role="tab" aria-label="Show Dusty Rose dress offer slide" aria-selected="false" data-hero-dot="1" class="hero-dot"></button>
           <button type="button" role="tab" aria-label="Show Periwinkle teen tee offer slide" aria-selected="false" data-hero-dot="2" class="hero-dot"></button>
         </div>
-        <!-- Hero Social Media Hooks (Facebook, WhatsApp, Instagram) -->
-        <div aria-label="Social media" class="absolute top-5 right-4 lg:right-6 z-30 inline-flex items-center gap-2 px-2.5 py-1.5 rounded-full bg-light-surface/75 backdrop-blur-sm border border-white/80 shadow-sm">
+        <!-- Hero Social Media Hooks (Desktop top-right only; shown in strip below hero on mobile) -->
+        <div aria-label="Social media" class="hidden sm:inline-flex absolute top-5 right-4 lg:right-6 z-30 items-center gap-2 px-2.5 py-1.5 rounded-full bg-light-surface/75 backdrop-blur-sm border border-white/80 shadow-sm">
           <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Bathiya Tex on Facebook" class="w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-primary-container hover:bg-blush-pink transition-colors">
             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
           </a>
@@ -334,9 +334,26 @@
         </div>
       </div>
 
-      <!-- Minimal Trust Strip -->
+      <!-- Minimal Trust Strip (Desktop) / Social Media Bar (Mobile) -->
       <div class="bg-light-surface/90 backdrop-blur-sm border-y border-light-outline-variant/70">
-        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-3.5 flex flex-wrap items-center justify-center sm:justify-between gap-x-8 gap-y-2 text-light-on-surface-variant">
+        <!-- Mobile: Social Media Links -->
+        <div aria-label="Social media" class="flex sm:hidden items-center justify-center gap-6 px-4 py-3 text-light-on-primary-container">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Bathiya Tex on Facebook" class="inline-flex items-center gap-1.5 font-label text-[12px] hover:text-light-primary transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://wa.me/94774582910" target="_blank" rel="noopener" aria-label="Chat with Bathiya Tex on WhatsApp" class="inline-flex items-center gap-1.5 font-label text-[12px] hover:text-light-primary transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.23c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 6.99c0 5.46-4.44 9.88-9.89 9.88zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Bathiya Tex on Instagram" class="inline-flex items-center gap-1.5 font-label text-[12px] hover:text-light-primary transition-colors">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0-2.16C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.86 5.86 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.86 5.86 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.86 5.86 0 0 0 2.13-1.38 5.86 5.86 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.86 5.86 0 0 0-1.38-2.13A5.86 5.86 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.41-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+
+        <!-- Desktop: Trust Items -->
+        <div class="hidden sm:flex max-w-7xl mx-auto px-gutter-md md:px-page-margin py-3.5 flex-wrap items-center justify-between gap-x-8 gap-y-2 text-light-on-surface-variant">
           <div class="flex items-center gap-2">
             <span class="material-symbols-outlined text-[17px] text-light-primary" aria-hidden="true">local_shipping</span>
             <span class="font-label text-label-sm uppercase tracking-[0.08em]">2–4 Day Islandwide Delivery</span>
