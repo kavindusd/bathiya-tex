@@ -191,12 +191,12 @@ html {
 }
 
 .title-gradient-anim {
-  background: linear-gradient(120deg, #46272F 0%, #79545D 28%, #C06E81 52%, #9A6454 76%, #46272F 100%);
-  background-size: 240% 240%;
+  background: linear-gradient(120deg, #B83B6F 0%, #E86A92 24%, #E8A838 50%, #D95B7A 76%, #79545D 100%);
+  background-size: 260% 260%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: gradientShift 5.5s ease-in-out infinite;
+  animation: gradientShift 4.5s ease-in-out infinite;
 }
 
 /* Rapid Page & Scroll Reveal Animations */
