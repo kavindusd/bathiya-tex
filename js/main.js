@@ -105,7 +105,7 @@
     const grid = document.getElementById('new-arrivals-grid');
     if (!grid) return;
     const items = PRODUCTS.filter((p) => p.newArrival).slice(0, 4);
-    grid.innerHTML = items.map((p) => createProductCard(p, { ribbon: 'assets/images/decor/rib-2.png' })).join('');
+    grid.innerHTML = items.map((p) => createProductCard(p)).join('');
   }
 
   function renderPopularPicks() {
