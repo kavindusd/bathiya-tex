@@ -50,12 +50,6 @@
     ? `${UI.formatLKR(product.price)} <span class="text-[16px] text-light-outline line-through font-normal ml-2">${UI.formatLKR(product.originalPrice)}</span>`
     : UI.formatLKR(product.price);
 
-  function updateWhatsAppLink() {
-    const waBtn = document.getElementById('pd-wa-btn');
-    const msg = `Hi ${STORE_CONFIG.brandName}, I'd like to order:\n• ${product.name} (Size ${selectedSize}) x${quantity} — ${UI.formatLKR(product.price * quantity)}`;
-    waBtn.href = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-  }
-
   function renderSizes() {
     const container = document.getElementById('pd-sizes');
     container.innerHTML = product.sizes
@@ -77,25 +71,29 @@
     if (!btn) return;
     selectedSize = btn.dataset.pdSize;
     renderSizes();
-    updateWhatsAppLink();
   });
 
   const qtyVal = document.getElementById('pd-qty-val');
   document.getElementById('pd-qty-dec').addEventListener('click', () => {
     quantity = Math.max(1, quantity - 1);
     qtyVal.textContent = String(quantity);
-    updateWhatsAppLink();
   });
   document.getElementById('pd-qty-inc').addEventListener('click', () => {
     quantity = Math.min(20, quantity + 1);
     qtyVal.textContent = String(quantity);
-    updateWhatsAppLink();
   });
 
   document.getElementById('pd-add-btn').addEventListener('click', () => {
     for (let i = 0; i < quantity; i++) {
       UI.addToBag(product.id, selectedSize);
     }
+  });
+
+  document.getElementById('pd-buy-btn')?.addEventListener('click', () => {
+    for (let i = 0; i < quantity; i++) {
+      UI.addToBag(product.id, selectedSize);
+    }
+    window.location.href = 'checkout.html';
   });
 
   // Related products
@@ -108,5 +106,4 @@
     .join('');
 
   renderSizes();
-  updateWhatsAppLink();
 })();
