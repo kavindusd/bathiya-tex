@@ -507,6 +507,19 @@
       }
     }, { passive: true });
 
+    // Keyboard Left/Right arrow support for desktop
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.key === 'ArrowLeft') {
+        goTo(current - 1);
+        startAuto();
+      } else if (e.key === 'ArrowRight') {
+        goTo(current + 1);
+        startAuto();
+      }
+    });
+
     root.addEventListener('mouseenter', stopAuto);
     root.addEventListener('mouseleave', startAuto);
     root.addEventListener('focusin', stopAuto);
