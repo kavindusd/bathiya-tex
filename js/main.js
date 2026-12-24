@@ -541,6 +541,25 @@
     });
   }
 
+  // Scroll-triggered reveal animations
+  function initScrollReveal() {
+    const targets = document.querySelectorAll('main > section, .card-refined');
+    if (!targets.length || !('IntersectionObserver' in window)) return;
+    targets.forEach((el) => el.classList.add('reveal'));
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.06, rootMargin: '0px 0px -24px 0px' }
+    );
+    targets.forEach((el) => io.observe(el));
+  }
+
   // -------------------------------------------------------------------------
   // Init
   // -------------------------------------------------------------------------
@@ -552,4 +571,5 @@
   updateBagUI();
   bindEvents();
   initHeroCarousel();
+  initScrollReveal();
 })();
